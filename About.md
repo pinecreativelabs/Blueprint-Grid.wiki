@@ -13,3 +13,10 @@ Most CSS grid systems only offer one method for creating responsive layouts. Blu
 * Mobile-first approach
 
 ## How can Blueprint Grid be used?
+It can be used to create layouts for just about anything, including: 
+* Responsive website layouts
+* Dashboard / application pages
+* Printer-friendly layouts 
+
+## Where did Blueprint Grid come from?
+The term blueprint is used to refer to a floor plan or overall layout, especially in architecture. Brutalist style architecture inspired the creation of Brutalist Framework, which is where Blueprint Grid came from. 
