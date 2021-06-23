@@ -15,6 +15,7 @@ Panes are elements that fill up the entire viewport, which can be evenly divided
 * Quarters (4x4 = 16 panes)
 * Fifths (5x5 = 25 panes)
 * Sixths (6x6 = 36 panes)
+
 Panes cannot be nested within containers, as they will occupy the full viewport regardless. They are very useful for app layouts that need to be contained explicitly within a viewport. 
 
 ### Blocks
