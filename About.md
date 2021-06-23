@@ -22,6 +22,7 @@ It can be used to create layouts for just about anything, including:
 The term blueprint is used to refer to a floor plan or overall layout, especially in architecture. Brutalist style architecture inspired the creation of Brutalist Framework, which is where Blueprint Grid came from. 
 
 ***
+## A Multimethod Grid System
 There are three methods for creating layouts: 
 1. B3Grid (Flexbox-based)
 2. CSS grid
