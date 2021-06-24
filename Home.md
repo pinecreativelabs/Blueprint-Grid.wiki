@@ -23,16 +23,14 @@ The term blueprint is used to refer to a floor plan or overall layout, especiall
 
 ***
 ## A Multimethod Grid System
-There are three methods for creating layouts: 
+There are four methods for creating layouts: 
 1. B3Grid (Flexbox-based)
-2. CSS grid
-3. Print Grid
+2. CSS grid (layouts based on CSS grid)
+3. Print Grid (paper-friendly print grid)
+4. PolyGrid (bonus method!)
 
 ### B3Grid: Blocks & Bricks Base Grid
 Panckakess.
 
 ### CSS Grid
 Using CSS grid, create layouts with up to 6 columns. Columns auto-adjust to best-fit the content. Elements can be made to span up to 6 rows or columns, as well as start on either up to the 6th row or column. 
-
-### Print Grid
-Intended primarily for printer-friendly content, create elements with up to 12 columns. Columns can have specified widths in either cm- or em-based units. 
