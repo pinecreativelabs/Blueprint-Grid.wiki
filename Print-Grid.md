@@ -19,3 +19,6 @@ By default, _.pgrid_ creates 1em of gap spacing between columns. Use these class
 * **.cg-4x** - quadruples gap spacing (4em)
 * **.cg-5x** - 5x the gap spacing (5em)
 * **.cg-6x** - 6x the gap spacing (6em)
+
+## Paper Pages
+Some content may be designed for specific paper page sizes, intended for printing. We've included some common paper page sizes, which _.pgrid_ content can be wrapped within. Wrap printable content within a paper page, like so: **.paper .page**.
