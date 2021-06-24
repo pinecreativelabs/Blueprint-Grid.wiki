@@ -25,6 +25,7 @@ Row heights automatically adjust to height of the contained elements. However, r
 The first element in a CSS grid can made to start in either a column or row. To start in a column, apply the class **.c-start-_X_** to the first element, where _X_ can be 1 - 6. To start on a row, replace _c_ with _r_. 
 
 EX1: **.grid.col-4 p.c-start-3** - Within a 4-column grid, the first paragraph will start in the 3rd column. 
+
 EX2: **.grid.col-4 p.r-start-2** - Within a 4-column grid, the first paragraph will start on the 2nd row. 
 
 ### Spanning
