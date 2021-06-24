@@ -10,3 +10,12 @@ EX: **p.pgrid.cc3** = paragraph divided into 3 columns.
 
 ### COLUMN WIDTHS
 There are two measurement units that can be used to specify column widths: _em_ or _cm_.
+
+### COLUMN GAPS
+By default, _.pgrid_ creates 1em of gap spacing between columns. Use these classes to modify the amount of gap spacing:
+* **.no-gap** - removes gap spacing
+* **.cg-2x** - doubles gap spacing (2em)
+* **.cg-3x** - triples gap spacing (3em)
+* **.cg-4x** - quadruples gap spacing (4em)
+* **.cg-5x** - 5x the gap spacing (5em)
+* **.cg-6x** - 6x the gap spacing (6em)
