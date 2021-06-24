@@ -1,6 +1,6 @@
 CSS Grid is an alternate method for creating layouts. Rows and columns are automatically formed, and auto-adjust to best fit content within them. Unlike the flexbox-based B3Grid method, there is less control over controlling the size (width and height) of each element. However, markup is much simpler and requires applying far fewer classes to elements. 
 
-### Markup
+### Grid Markup
 Wrap elements within a container with the class **.grid**. By default, only one column will be created. To create multiple columns, also apply class **.col-_X_**, where _X_ can be between 1 and 6 (one to six columns). 
 
 EX: **.grid.col-3** - creates a 3-column grid. 
@@ -20,3 +20,6 @@ Row heights automatically adjust to height of the contained elements. However, r
 * **.rh-one-third** - 33% of height of viewport
 * **.rh-one-quarter/fourth** - 25% of height of viewport
 * **.rh-one-fifth** - 20% of height of viewport
+
+### Start Positions
+The first element in a CSS grid can made to start in either a column or row. To start in a column, apply the class **.c-start-_X_** to the first element, where _X_ can be 1 - 6. To start on a row, replace _c_ with _r_. 
