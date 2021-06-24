@@ -3,5 +3,5 @@ Intended primarily for printer-friendly content, Print Grid can be used to divid
 ## .pgrid
 Apply the class **.pgrid** to any element that will be divided into columns. This is most ideal for paragraphs, although any element can be have this applied. 
 
-## COLUMN COUNT
+### COLUMN COUNT
 To specify how many columns should be created, apply class  **.cc-_X_**, where _X_ can be 1 - 12 (up to 12 columns). 
