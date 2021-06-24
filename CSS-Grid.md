@@ -2,3 +2,7 @@ CSS Grid is an alternate method for creating layouts. Rows and columns are autom
 
 ### Markup
 Wrap elements within a container with the class **.grid**. By default, only one column will be created. To create multiple columns, also apply class **.col-_X_**, where _X_ can be between 1 and 6 (one to six columns). 
+
+EX: **.grid.col-3** - creates a 3-column grid. 
+
+**G A P S.** By default, there are no gaps between columns. Simply apply the class **.gap** to add column gap spacing. 
