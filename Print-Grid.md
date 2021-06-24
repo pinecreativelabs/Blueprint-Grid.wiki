@@ -43,3 +43,5 @@ Paper page sizes can be specified by applying any of the below classes to a _.pa
 * **.tabloid** - 11 x 17in
 * **.ledger** - 17 x 11in
 * **.jr-legal** - 5 x 8in
+
+By default, paper pages have 1cm of padding. To remove page padding, simply apply class _.no-pad_ to a page container (ex. **.paper .page.no-pad**).
