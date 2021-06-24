@@ -6,5 +6,5 @@ PolyGrid is based on flexbox, and is most ideal for creating a visual link list.
 ### IsoGrid
 IsoGrid is based on CSS grid, and is most useful for a unique showcase of products or other featured content. IsoGrid is fluid-with, and is fully responsive. Apply class **.isogrid** to an unordered list, and the markup for each list item should have: 
 * Two _div_ elements (each is a skewed "wall"). Any content can be placed within these. 
-* _img_ tag. This can be wrapped within a link. 
+* Standalone _img_ tag. This can be wrapped within a link. 
 
