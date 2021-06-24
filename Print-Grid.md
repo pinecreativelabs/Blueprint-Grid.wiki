@@ -22,3 +22,19 @@ By default, _.pgrid_ creates 1em of gap spacing between columns. Use these class
 
 ## Paper Pages
 Some content may be designed for specific paper page sizes, intended for printing. We've included some common paper page sizes, which _.pgrid_ content can be wrapped within. Wrap printable content within a paper page, like so: **.paper .page**.
+
+### Page Sizes
+Paper page sizes can be specified by applying any of the below classes to a _.page_ (ex. **.paper .page.a4**). 
+* **.a0** - 
+* **.a1** - 
+* **.a2** - 
+* **.a3** - 
+* **.a4** - 
+* **.a5** - 
+* **.a6** - 
+* **.a7** - 
+* **.b5** - 
+* **.c5** - 
+* **.letter** - 
+* **.gov-letter** - 
+* **.half-letter** - 
