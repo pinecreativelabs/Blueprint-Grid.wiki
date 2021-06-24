@@ -5,4 +5,18 @@ Wrap elements within a container with the class **.grid**. By default, only one 
 
 EX: **.grid.col-3** - creates a 3-column grid. 
 
-**G A P S.** By default, there are no gaps between columns. Simply apply the class **.gap** to add column gap spacing. 
+### G A P S
+By default, there are no gaps between columns. Simply apply the class **.gap** to the grid wrapper to add column gap spacing. 
+
+### Column Flow
+By default, elements flow horizontally in a row. To make elements flow vertically, simply apply the class **.col** to the grid wrapper. 
+
+### Row Height
+Row heights automatically adjust to height of the contained elements. However, row heights can be limited to adjust to proportions of the height of the viewport. Apply any of these classes to restrict row height based on viewport height: 
+* **.rh-full** - each row fills up 100% of the height of the viewport
+* **.rh-three-fourths/quarters** - 75% height of viewport
+* **.rh-two-thirds** - 67% of height of viewport
+* **.rh-half** - 50% of height of viewport
+* **.rh-one-third** - 33% of height of viewport
+* **.rh-one-quarter/fourth** - 25% of height of viewport
+* **.rh-one-fifth** - 20% of height of viewport
