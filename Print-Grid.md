@@ -35,6 +35,11 @@ Paper page sizes can be specified by applying any of the below classes to a _.pa
 * **.a7** - 
 * **.b5** - 
 * **.c5** - 
-* **.letter** - 
-* **.gov-letter** - 
-* **.half-letter** - 
+* **.letter** - 8.5 x 11in
+* **.gov-letter** - 8 x 10in
+* **.half-letter** - 5.5 x 8.5in
+* **.legal** - 8.5 x 14in
+* **.gov-legal** - 8.5 x 13in
+* **.tabloid** - 11 x 17in
+* **.ledger** - 17 x 11in
+* **.jr-legal** - 5 x 8in
