@@ -133,10 +133,22 @@ Items can be made to scale, or _grow_, in proportion to it's container. By defau
 ***
 ## Responsive Behavior
 Some layouts may need to have specific widths or behaviors on various device sizes. Supported device (screen) sizes are: 
-* **XX-Large** - TVs and Large Desktops (>=1601px)
-* **X-Large** - Desktops (between 1201 and 1600px)
-* **Large** - Laptops (between 769 and 1200px)
-* **Medium** - Tablets (between 481 and 768px)
-* **Small** - Mobile (between 321 and 480px)
-* **X-Small** - Small Mobile (<=320px)
-* **XX-Small** - Wearables (<=165px) 
+* **XX-Large** - TVs and Large Desktops (_>1600px_)
+* **X-Large** - Desktops (_between 1200 and 1600px_)
+* **Large** - Laptops (_between 768 and 1200px_)
+* **Medium** - Tablets (_between 480 and 768px_)
+* **Small** - Standard Mobile (_between 320 and 480px_)
+* **X-Small** - Small Mobile (_<=320px_)
+* **XX-Small** - Wearables (_<=165px_)
+
+### Screen Size Widths
+In addition to using the base widths, screen-size-specific classes can be applied to any element. For example, a three-column block layout could become two columns over one full column on a small mobile device. 
+* **.xxl-_X_**
+* **.xl-_X_**
+* **.lg-_X_**
+* **.md-_X_**
+* **.sm-_X_**
+* **.xs-_X_**
+* **.xxs-_X**
+
+Where _X_ is a numeric value ranging between 5 and 100, incremented by a value of 5 (_5, 10 , 15, ..., 90, 95, 100). 
