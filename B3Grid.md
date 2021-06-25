@@ -100,7 +100,7 @@ Base heights are proportionate to the viewport height. Apply the class **.bh-_X_
 
 EX1: **.block.bh-50** - the block will occupy 50% of the height of the viewport
 
-EX2: **.brick.bh-33** - the block will occupy one-third of the height of the viewport
+EX2: **.brick.bh-33** - the brick will occupy one-third of the height of the viewport
 
 EX3: **.bh-25** - the item will take up 25% of the height of the viewport
 
@@ -108,3 +108,24 @@ EX3: **.bh-25** - the item will take up 25% of the height of the viewport
 To make the height of an item relative to that of it's container, simply remove the _b_ from a Base Height class: **.h-_X_**. 
 
 EX: **.h-100** - the item will be equal to 100% of the height of it's container. 
+
+### Quick Widths
+A simple and quick way to create up to 6 columns is to apply any of the below classes to a wrapper element: 
+* **.full** - single column at 100% width
+* **.halves** - two columns at 50% width each
+* **.thirds** - three columns at 33.33% width each
+* **.quarters / .fourths** - four columns at 25% width each
+* **.fifths** - five columns at 20% width each
+* **.sixths** - six columns at about 17% width each
+
+EX: **.row.fourths** - each item contained within this wrapper will be 25% of the width of the container. 
+
+### Scaling (Growth Rates)
+Items can be made to scale, or _grow_, in proportion to it's container. By default, all items grow at a 1:1 ratio, making all items of the same width, when no width-specific classes are applied. To adjust the ratio in which a specific item adjusts it's width in relation to the other items in a row, apply any of these classes: 
+* **.g0** or **.no-grow** - removes growth ratio, making item appear as an inline item 
+* **.g1** - default growth rate
+* **.g2** - doubles item width in proportion to other items
+* **.g3** - triples item width in proportion to other items
+* **.g4** - 4x the item width in proportion to other items
+* **.g5** - 5x item width in proportion to other items
+* **.g6** - 6x item width in proportion to other items
