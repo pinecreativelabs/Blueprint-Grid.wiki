@@ -38,3 +38,6 @@ Similar to blocks, bricks are flexbox units that are rendered as an inline block
 
 ### Tiles
 Tiles are flexbox units that are specific to unordered lists, and rendered as inline blocks. They are most ideal for small compact layouts, such as a menu or other UI design. Tiles can be nested within anything. Simply create an unordered list with the class **.tiles**! 
+
+***
+## Directions & Alignments
