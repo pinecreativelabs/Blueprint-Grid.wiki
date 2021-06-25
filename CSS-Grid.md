@@ -30,3 +30,7 @@ EX2: **.grid.col-4 p.r-start-2** - Within a 4-column grid, the first paragraph w
 
 ### Spanning
 Span elements across up to 6 columns or rows. To span any element across columns, apply the class **.c-span-_X_**, where _X_ can be 1 - 6. To span across rows, replace _c_ with _r_.
+
+EX1: **.grid.col-5 div.c-span-2** - Within a 5-column grid, the div element will span across 2 columns.
+
+EX2: **.grid.col-5 div.r-span-3** - Within a 5-column grid, the div element will span across 3 rows.
