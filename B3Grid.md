@@ -159,14 +159,14 @@ For example, a three-column block layout could become two columns over one full 
 
 ### Responsive Alignments
 Align items on specific screen sizes: 
-* **.around-**xxl / xl / lg / md / sm
-* **.between-**xxl / xl / lg / md / sm
-* **.evenly-**xxl / xl / lg / md / sm
+* **.around-** xxl / xl / lg / md / sm
+* **.between-** xxl / xl / lg / md / sm
+* **.evenly-** xxl / xl / lg / md / sm
 
 Note that alignments are NOT supported at the xs and xxs sizes. 
 
 ### Responsive Ordering
 Align items on specific screen sizes: 
-* **.featured-**xxl / xl / lg / md / sm / xs / xxs
-* **.first-**xxl / xl / lg / md / sm / xs / xxs
-* **.last-**xxl / xl / lg / md / sm / xs / xxs
+* **.featured-** xxl / xl / lg / md / sm / xs / xxs
+* **.first-** xxl / xl / lg / md / sm / xs / xxs
+* **.last-** xxl / xl / lg / md / sm / xs / xxs
