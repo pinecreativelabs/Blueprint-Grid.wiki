@@ -25,7 +25,7 @@ Simply apply the class **.pane** to an element, and wrap elements within it. Let
 
 **.pane.thirds**
 
-If we add more than 9 elements to the above container, the 10th or more items won't be displayed. However, we could change that to **.quarters**, assuming there are at most 16 panes. The maximum number of panes that can be displayed is 36 (**.pane.sixths** to create a 6x6 pane layout). 
+If we add more than 9 elements to the above container, the 10th or more items won't be displayed. However, we could change that to **.quarters**, assuming there are at most 16 panes (or simply wrap the additional elements within another **.pane.thirds** unit. The maximum number of panes that can be displayed is 36 (**.pane.sixths** to create a 6x6 pane layout). 
 
 ### Blocks
 Blocks are flexbox units that are most ideal for standard web and application layouts. Blocks can be nested within panes, other blocks, or within a CSS grid layout. 
