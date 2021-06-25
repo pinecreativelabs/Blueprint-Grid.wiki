@@ -124,8 +124,12 @@ EX: **.row.fourths** - each item contained within this wrapper will be 25% of th
 Items can be made to scale, or _grow_, in proportion to it's container. By default, all items grow at a 1:1 ratio, making all items of the same width, when no width-specific classes are applied. To adjust the ratio in which a specific item adjusts it's width in relation to the other items in a row, apply any of these classes: 
 * **.g0** or **.no-grow** - removes growth ratio, making item appear as an inline item 
 * **.g1** - default growth rate
-* **.g2** - doubles item width in proportion to other items
-* **.g3** - triples item width in proportion to other items
+* **.g2** - 2x item width in proportion to other items
+* **.g3** - 3x item width in proportion to other items
 * **.g4** - 4x the item width in proportion to other items
 * **.g5** - 5x item width in proportion to other items
 * **.g6** - 6x item width in proportion to other items
+
+***
+## Responsive Behavior
+OH BEHAVE. 
