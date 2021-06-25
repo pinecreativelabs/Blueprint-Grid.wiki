@@ -73,3 +73,9 @@ To vertically align items, apply these classes:
 * **.center** or **.middle** - aligns items in the center / middle of wrapper
 * **.stretch** - items are stretched to fit container
 * **.baseline** - aligns items on the baseline 
+
+### Ordering
+Apply these classes to individual items: 
+* **.featured** - always displayed first, taking top priority
+* **.first** - displayed first
+* **.last** - displayed last
