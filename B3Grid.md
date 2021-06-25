@@ -37,7 +37,17 @@ Blocks are flexbox units that are most ideal for standard web and application la
 Similar to blocks, bricks are flexbox units that are rendered as an inline block. These are ideal for creating a more compact layout, and they can be nested within panes, blocks, or within a CSS grid layout. Wrap **.brick** elements within a **.brick-wrap** or **.row** wrapper. 
 
 ### Tiles
-Tiles are flexbox units that are specific to unordered lists, and rendered as inline blocks. They are most ideal for small compact layouts, such as a menu or other UI design. Tiles can be nested within anything. Simply create an unordered list with the class **.tiles**! 
+Tiles are flexbox units that are specific to unordered lists, and rendered as inline blocks. They are most ideal for small compact layouts, such as a menu or other UI design. Tiles can be nested within anything. Simply create an unordered list with the class **.tiles**!
 
 ***
-## Directions & Alignments
+## Containers
+We can wrap blocks, bricks, and tiles within containers in order to restrict their width. 
+* **.container** - standard container, up to 75em.
+* **.container-960** - limits width up to 960px
+* **.container-1200** - limits width up to 1200px
+* **.container-1600** - limits width up 1600px
+* **.container-fluid** - 100% width
+
+***
+## Direction & Alignments
+Out of the box, all elements flow horizontally in a row direction, and use a baseline alignment. These can be overridden by applying some classes to the unit wrappers. 
