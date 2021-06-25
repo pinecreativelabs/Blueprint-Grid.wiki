@@ -49,7 +49,7 @@ We can wrap blocks, bricks, and tiles within containers in order to restrict the
 * **.container-fluid** - 100% width
 
 ***
-## Direction & Alignments
+## Direction, Alignments, Ordering
 Out of the box, all elements flow horizontally in a row direction, and use a baseline alignment. These can be overridden by applying some classes to the unit wrappers. 
 
 ### Columns
@@ -59,3 +59,15 @@ Apply class **.col** or **.column** to any unit wrapper to make elements flow ve
 We can reverse the flow of elements so that elements go from last to first. This can be applied to both rows or columns. 
 * **.row-rev** or **.row.reverse** - reverse row order
 * **.col-rev** or **.col.reverse** - reverse column order
+
+### Horizontal Alignments
+We can horizontally align elements by wrapping them with a unit wrapper with these classes applied: 
+* **.around** - items have space before, between, and after them
+* **.between** - items have space between them
+* **.evenly** - items have even spacing between them
+
+### Vertical Alignments
+To vertically align elements, wrap them within a unit wrapper with these classes: 
+* **.top** or **.start** - aligns items at the top / beginning of wrapper
+* **.bottom** or **.end** - aligns items at the bottom / end of wrapper 
+* **.center** or **.middle** - aligns items in the center / middle of wrapper
