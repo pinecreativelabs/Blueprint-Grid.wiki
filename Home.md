@@ -25,4 +25,4 @@ It can be used to create layouts for just about anything, including:
 * Printer-friendly layouts 
 
 ### Where did Blueprint Grid come from?
-The term blueprint is used to refer to a floor plan or overall layout, especially in architecture. Brutalist style architecture inspired the creation of Brutalist Framework, which is where Blueprint Grid came from. 
+The term blueprint is used to refer to a floor plan or overall layout, especially in architecture. Brutalist style architecture inspired the creation of [Brutalist Framework](http://www.brutalistframework.com), which is where Blueprint Grid came from. 
