@@ -1,4 +1,4 @@
-B3Grid is a flexbox-based method to create layouts. 
+B3Grid (Blocks and Bricks Base Grid) is a flexbox-based method to create layouts. 
 
 ## The Basics
 B3Grid is comprised of "units", each of which has different behaviors. 
@@ -40,4 +40,4 @@ Blocks are flexbox units that are most ideal for standard web and application la
 Similar to blocks, bricks are flexbox units that are rendered as an inline block. These are ideal for creating a more compact layout, and they can be nested within panes, blocks, or within a CSS grid layout. Wrap **.brick** elements within a **.brick-wrap** or **.row** wrapper. 
 
 ### Tiles
-Tiles are flexbox units that are specific to unordered lists, and rendered as inline blocks. They are most ideal for small compact layouts, such as a menu or other UI design. Tiles can be nested within anything. 
+Tiles are flexbox units that are specific to unordered lists, and rendered as inline blocks. They are most ideal for small compact layouts, such as a menu or other UI design. Tiles can be nested within anything. Simply create an unordered list with the class **.tiles**! 
