@@ -142,7 +142,7 @@ Some layouts may need to have specific widths or behaviors on various device siz
 * **XX-Small** - Wearables (_<=165px_)
 
 ### Screen Size Widths
-In addition to using the base widths, screen-size-specific classes can be applied to any element. For example, a three-column block layout could become two columns over one full column on a small mobile device. 
+In addition to using the base widths, screen-size-specific classes can be applied to any element. 
 * **.xxl-_X_**
 * **.xl-_X_**
 * **.lg-_X_**
@@ -151,4 +151,10 @@ In addition to using the base widths, screen-size-specific classes can be applie
 * **.xs-_X_**
 * **.xxs-_X**
 
-Where _X_ is a numeric value ranging between 5 and 100, incremented by a value of 5 (_5, 10 , 15, ..., 90, 95, 100). 
+Where _X_ is a numeric value ranging between 5 and 100, incremented by a value of 5 (5, 10 , 15, ..., 90, 95, 100). Also supported are one-third and two-third widths (33, 34 and 66, 67 respectively).
+
+For example, a three-column block layout could become two columns over one full column on a tablet device. To do this, our markup would be: 
+
+**.block.bw33.md-50, .block.bw33.md-50, .block.bw33.md-100**
+
+### 
