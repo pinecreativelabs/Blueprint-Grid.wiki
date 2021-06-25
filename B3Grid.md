@@ -110,7 +110,7 @@ To make the height of an item relative to that of it's container, simply remove 
 EX: **.h-100** - the item will be equal to 100% of the height of it's container. 
 
 ### Quick Widths
-A simple and quick way to create up to 6 columns is to apply any of the below classes to a wrapper element: 
+A simple and quick way to create a layout with up to 6 columns, with responsive support. Apply any of the below classes to a wrapper element: 
 * **.full** - single column at 100% width
 * **.halves** - two columns at 50% width each
 * **.thirds** - three columns at 33.33% width each
@@ -157,4 +157,16 @@ For example, a three-column block layout could become two columns over one full 
 
 **.block.bw33.md-50, .block.bw33.md-50, .block.bw33.md-100**
 
-### 
+### Responsive Alignments
+Align items on specific screen sizes: 
+* **.around-**xxl / xl / lg / md / sm
+* **.between-**xxl / xl / lg / md / sm
+* **.evenly-**xxl / xl / lg / md / sm
+
+Note that alignments are NOT supported at the xs and xxs sizes. 
+
+### Responsive Ordering
+Align items on specific screen sizes: 
+* **.featured-**xxl / xl / lg / md / sm / xs / xxs
+* **.first-**xxl / xl / lg / md / sm / xs / xxs
+* **.last-**xxl / xl / lg / md / sm / xs / xxs
