@@ -91,6 +91,6 @@ Base widths can be applied to any element item, and are based on a percentage wi
 
 EX1: **.block.bw-75, .block.bw-25** - two blocks, with the first occupying 75% width, the second occupying 25% width. 
 
-EX2: **.block.bw-one-third, .block.bw-two-thirds** - two blocks, with the first taking up one-third, the second taking up two-thirds width.
+EX2: **.brick.bw-one-third, .brick.bw-two-thirds** - two bricks, with the first taking up one-third, the second taking up two-thirds width.
 
-EX3: **.block.bw-20, .block.bw-60, .block-bw-20** - three blocks, with the first and third taking up 20% width each, and the middle block taking up 40% width. 
+EX3: **.bw-20, .bw-60, .bw-20** - three items, with the first and third taking up 20% width each, and the middle block taking up 40% width. 
