@@ -67,7 +67,9 @@ We can horizontally align elements by wrapping them with a unit wrapper with the
 * **.evenly** - items have even spacing between them
 
 ### Vertical Alignments
-To vertically align elements, wrap them within a unit wrapper with these classes: 
+To vertically align items, apply these classes: 
 * **.top** or **.start** - aligns items at the top / beginning of wrapper
 * **.bottom** or **.end** - aligns items at the bottom / end of wrapper 
 * **.center** or **.middle** - aligns items in the center / middle of wrapper
+* **.stretch** - items are stretched to fit container
+* **.baseline** - aligns items on the baseline 
