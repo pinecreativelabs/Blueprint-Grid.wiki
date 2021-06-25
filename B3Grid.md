@@ -82,7 +82,15 @@ Apply these classes to individual items:
 
 ***
 ## Base Widths & Heights
-Unit wrappers and individual items can have widths and heights defined. As a general width and height rule, the values range from 5 to 100, incremented in values of 5 (ex. _5, 10, 15, 20, ... 90, 95, 100_). 
+Unit wrappers and individual items can have widths and heights defined.
+
+Width and height values range from 5 to 100, incremented in values of 5 (ex. 5, 10, 15, ... ,90, 59, 100). Also supported are one-third and two-third widths (33, 34 and 66, 67 respectively). 
 
 ### Base Widths
-Base widths can be applied to any element item, and are based on a percentage width of it's container.
+Base widths can be applied to any element item, and are based on a percentage width of it's container. Apply the class **.bw-_X_, where _X_ is a numeric value as stated above. 
+
+EX1: **.block.bw-75, .block.bw-25** - two blocks, with the first occupying 75% width, the second occupying 25% width. 
+
+EX2: **.block.bw-one-third, .block.bw-two-thirds** - two blocks, with the first taking up one-third, the second taking up two-thirds width.
+
+EX3: **.block.bw-20, .block.bw-60, .block-bw-20** - three blocks, with the first and third taking up 20% width each, and the middle block taking up 40% width. 
