@@ -29,3 +29,4 @@ EX1: **.grid.col-4 p.c-start-3** - Within a 4-column grid, the first paragraph w
 EX2: **.grid.col-4 p.r-start-2** - Within a 4-column grid, the first paragraph will start on the 2nd row. 
 
 ### Spanning
+Span elements across up to 6 columns or rows. To span any element across columns, apply the class **.c-span-_X_**, where _X_ can be 1 - 6. To span across rows, replace _c_ with _r_.
