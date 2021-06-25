@@ -1,7 +1,4 @@
-B3Grid (Blocks and Bricks Base Grid) is a flexbox-based method to create layouts. 
-
-## The Basics
-B3Grid is comprised of "units", each of which has different behaviors. 
+B3Grid (Blocks and Bricks Base Grid) is a flexbox-based method to create layouts, and is comprised of "units", each of which has different behaviors. 
 
 ## B3Grid Units
 There are four types of B3Grid units: 
