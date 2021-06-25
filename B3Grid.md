@@ -166,7 +166,7 @@ Align items on specific screen sizes:
 Note that alignments are NOT supported at the xs and xxs sizes. 
 
 ### Responsive Ordering
-Align items on specific screen sizes: 
+Like a boss, order items on specific screen sizes: 
 * **.featured-** xxl / xl / lg / md / sm / xs / xxs
 * **.first-** xxl / xl / lg / md / sm / xs / xxs
 * **.last-** xxl / xl / lg / md / sm / xs / xxs
