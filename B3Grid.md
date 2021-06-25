@@ -79,3 +79,10 @@ Apply these classes to individual items:
 * **.featured** - always displayed first, taking top priority
 * **.first** - displayed first
 * **.last** - displayed last
+
+***
+## Base Widths & Heights
+Unit wrappers and individual items can have widths and heights defined. As a general width and height rule, the values range from 5 to 100, incremented in values of 5 (ex. _5, 10, 15, 20, ... 90, 95, 100_). 
+
+### Base Widths
+Base widths can be applied to any element item, and are based on a percentage width of it's container.
