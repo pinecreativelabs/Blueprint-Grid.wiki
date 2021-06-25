@@ -94,3 +94,15 @@ EX1: **.block.bw-75, .block.bw-25** - two blocks, with the first occupying 75% w
 EX2: **.brick.bw-one-third, .brick.bw-two-thirds** - two bricks, with the first taking up one-third, the second taking up two-thirds width.
 
 EX3: **.bw-20, .bw-60, .bw-20** - three items, with the first and third taking up 20% width each, and the middle block taking up 40% width. 
+
+### Base Heights
+Base heights are proportionate to the viewport height. Apply the class **.bh-_X_, where _X_ is a numeric value as stated above. 
+
+EX1: **.block.bh-50** - the block will occupy 50% of the height of the viewport
+EX2: **.brick.bh-33** - the block will occupy one-third of the height of the viewport
+EX3: **.bh-25** - the item will take up 25% of the height of the viewport
+
+### Relative Heights
+To make the height of an item relative to that of it's container, simply remove the _b_ from a Base Height class: **.h-_X_**. 
+
+EX: **.h-100** - the item will be equal to 100% of the height of it's container. 
