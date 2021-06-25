@@ -34,10 +34,10 @@ It is also possible to divide pane units into full-height elements, so that each
 OUCH. Pane full!
 
 ### Blocks
-Blocks are flexbox units that are most ideal for standard web and application layouts. Blocks can be nested within panes, other blocks, or within a CSS grid layout. 
+Blocks are flexbox units that are most ideal for standard web and application layouts. Blocks can be nested within panes, other blocks, or within a CSS grid layout. Simply wrap **.block** elements within a wrapper with either class: **.block-wrap** or **.row** (they are both flexbox wrappers). 
 
 ### Bricks
-Similar to blocks, bricks are flexbox units that are rendered as an inline block. These are ideal for creating a more compact layout, and they can be nested within panes, blocks, or within a CSS grid layout. 
+Similar to blocks, bricks are flexbox units that are rendered as an inline block. These are ideal for creating a more compact layout, and they can be nested within panes, blocks, or within a CSS grid layout. Wrap **.brick** elements within a **.brick-wrap** or **.row** wrapper. 
 
 ### Tiles
 Tiles are flexbox units that are specific to unordered lists, and rendered as inline blocks. They are most ideal for small compact layouts, such as a menu or other UI design. Tiles can be nested within anything. 
