@@ -1,1 +1,1 @@
-No plans for next version as of yet.
+No plans for next version as of yet. Check back periodically.
