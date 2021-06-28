@@ -139,7 +139,7 @@ Some layouts may need to have specific widths or behaviors on various device siz
 * **Medium** - Tablets (_between 480 and 768px_)
 * **Small** - Standard Mobile (_between 320 and 480px_)
 * **X-Small** - Small Mobile (_<=320px_)
-* **XX-Small** - Wearables (_<=165px_)
+* **XX-Small** - Wearables (_<=240px_)
 
 ### Screen Size Widths
 In addition to using the base widths, screen-size-specific classes can be applied to any element. 
