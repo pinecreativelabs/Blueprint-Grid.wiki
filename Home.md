@@ -14,6 +14,7 @@ Blueprint Grid was created and developed by [Brad Fogelstrom](http://www.bradfog
 Because. Reasons.
 Most CSS grid systems only offer one method for creating responsive layouts. Blueprint Grid offers multiple methods, which are pretty simple and straight-forward. There are a few other reasons to use Blueprint Grid: 
 * Cross-browser support 
+* Backward compatibility to IE 10
 * Based on flexbox and CSS grid
 * Built-in media queries for responsive behavior support
 * Mobile-first approach
