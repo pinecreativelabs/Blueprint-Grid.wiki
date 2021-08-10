@@ -1,6 +1,5 @@
 **Proposed enhancements and changes:**
 
-* Add support for tiles to have nested unordered lists to be "child" tiles
 * Deeper integration of flexbox grid classes for improved Bootstrap compatibility 
 * Make Panes responsive across devices (TBD)
 
