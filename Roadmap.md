@@ -1,6 +1,6 @@
 **Proposed enhancements and changes:**
  
-* Make the following responsive across devices: Panes, growth rates
+* Make Panes responsive across devices
 
 
 **Completed for 1.1:**
@@ -8,4 +8,4 @@
 * Make all alignment classes responsive across all device types 
 * Removed max limit width for x-large sizes, so that it is now 1201px and up
 * Updated to better support latest Bootstrap grid (5.x)
-* Base and element height classes now responsive across devices
+* Base and element height and growth rate classes now responsive across devices
