@@ -160,7 +160,9 @@ For example, a three-column block layout could become two columns over one full 
 ### Responsive Growth Rates
 Apply growth rates to specific device sizes. Only works on blocks. 
 * **.block.gX-** xxl / xl / lg / md / sm / xs
+
 Where X is any value between 0 an 6. For example, a block could be made to grow 3x only on extra large devices:
+
 **.block.g3-xl**
 
 ### Responsive Alignments
