@@ -42,7 +42,7 @@ Tiles are flexbox units that are specific to unordered lists, and rendered as in
 ***
 ## Containers
 We can wrap blocks, bricks, and tiles within containers in order to restrict their width. 
-* **.container** - standard container, up to 75em.
+* **.container** - standard container, up to 87.5em (approx. 1400px).
 * **.container-960** - limits width up to 960px
 * **.container-1200** - limits width up to 1200px
 * **.container-1600** - limits width up 1600px
