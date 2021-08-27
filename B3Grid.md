@@ -133,11 +133,11 @@ Items can be made to scale, or _grow_, in proportion to it's container. By defau
 ***
 ## Responsive Behavior
 Some layouts may need to have specific widths or behaviors on various device sizes. Supported device (screen) sizes are: 
-* **XX-Large** - TVs and Large Desktops (_>1600px_)
-* **X-Large** - Desktops (_between 1200 and 1600px_)
-* **Large** - Laptops (_between 768 and 1200px_)
-* **Medium** - Tablets (_between 480 and 768px_)
-* **Small** - Standard Mobile (_between 320 and 480px_)
+* **XX-Large** - TVs and Large Desktops (_>=1600px_)
+* **X-Large** - Desktops (_>= 1200_)
+* **Large** - Laptops (_between 769 and 1200px_)
+* **Medium** - Tablets (_between 481 and 768px_)
+* **Small** - Standard Mobile (_between 321 and 480px_)
 * **X-Small** - Small Mobile (_<=320px_)
 * **XX-Small** - Wearables (_<=240px_)
 
