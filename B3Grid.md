@@ -134,7 +134,7 @@ Items can be made to scale, or _grow_, in proportion to it's container. By defau
 ## Responsive Behavior
 Some layouts may need to have specific widths or behaviors on various device sizes. Supported device (screen) sizes are: 
 * **XX-Large** - TVs and Large Desktops (_>=1601px_)
-* **X-Large** - Desktops (_>= 1201_)
+* **X-Large** - Desktops (_>= 1201px_)
 * **Large** - Laptops (_between 769 and 1200px_)
 * **Medium** - Tablets (_between 481 and 768px_)
 * **Small** - Standard Mobile (_between 321 and 480px_)
@@ -156,6 +156,12 @@ Where _X_ is a numeric value ranging between 5 and 100, incremented by a value o
 For example, a three-column block layout could become two columns over one full column on a tablet device. To do this, our markup would be: 
 
 **.block.bw33.md-50, .block.bw33.md-50, .block.bw33.md-100**
+
+### Responsive Growth Rates
+Apply growth rates to specific device sizes. Only works on blocks. 
+* **.block.gX-** xxl / xl / lg / md / sm / xs
+Where X is any value between 0 an 6. For example, a block could be made to grow 3x only on extra large devices:
+**.block.g3-xl**
 
 ### Responsive Alignments
 Align items on specific screen sizes: 
