@@ -170,13 +170,18 @@ For example, a three-column block layout could become two columns over one full 
 **.block.bw33.md-50, .block.bw33.md-50, .block.bw33.md-100**
 
 ### Responsive Heights
-Both base (viewport) and element heights have responsive support across devices. 
+Both base (viewport) and element heights have responsive support across devices.
+For base (viewport) heights: 
 * **.bh_X_-xxl**
 * **.bh_X_-xl**
 * **.bh_X_-lg**
 * **.bh_X_-md**
 * **.bh_X_-sm**
 * **.bh_X_-xs**
+
+For element heights (based on %), simply remove the **b** from the above classes. Note that **xxs** is NOT supported, since this covers devices 320px or less. 
+
+Where X is a numeric value ranging between 5 and 100, incremented by a value of 5 (5, 10 , 15, ..., 90, 95, 100). Also supported are one-third and two-third widths (33, 34 and 66, 67 respectively). 
 
 ### Responsive Growth Rates
 Apply growth rates to specific device sizes. Only works on blocks. 
