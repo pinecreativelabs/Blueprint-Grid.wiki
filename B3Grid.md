@@ -161,7 +161,7 @@ In addition to using the base widths, screen-size-specific classes can be applie
 * **.md-_X_**
 * **.sm-_X_**
 * **.xs-_X_**
-* **.xxs-_X**
+* **.xxs-_X_**
 
 Where _X_ is a numeric value ranging between 5 and 100, incremented by a value of 5 (5, 10 , 15, ..., 90, 95, 100). Also supported are one-third and two-third widths (33, 34 and 66, 67 respectively).
 
