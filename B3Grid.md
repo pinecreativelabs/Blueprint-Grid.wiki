@@ -169,6 +169,9 @@ For example, a three-column block layout could become two columns over one full 
 
 **.block.bw33.md-50, .block.bw33.md-50, .block.bw33.md-100**
 
+### Responsive Heights
+Both viewport and element heights are also responsive across devices. 
+
 ### Responsive Growth Rates
 Apply growth rates to specific device sizes. Only works on blocks. 
 * **.block.gX-** xxl / xl / lg / md / sm / xs
