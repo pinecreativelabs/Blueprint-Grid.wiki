@@ -40,6 +40,8 @@ Additional pane sizes can be specified as follows:
 * 6x4 (24 panes): **.pane.sixths.ph-quarters**
 * 6x5 (30 panes): **.pane.sixths.ph-fifths**
 
+For example, we may wish to display our top 10 most popular items. Our best bet would be wrap 10 **.block** items within a **.pane.fifths.ph-halves** wrapper.
+
 ### Blocks
 Blocks are flexbox units that are most ideal for standard web and application layouts. Blocks can be nested within panes, other blocks, or within a CSS grid layout. Simply wrap **.block** elements within a wrapper with either class: **.block-wrap** or **.row** (they are both flexbox wrappers). 
 
