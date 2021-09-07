@@ -28,11 +28,17 @@ It is also possible to divide pane units into full-height elements, so that each
 
 **.pane.full.quarters**
 
-Limit the height of pane rows to either halves, thirds, quarters, or fifths. Simply add any of the below supported classes: 
-* .ph-halves
-* .ph-thirds
-* .ph-quarters
-* .ph-fifths
+Additional pane sizes can be specified as follows: 
+* 3x2 panes: **.pane.thirds.ph-halves**
+* 4x2 panes: **.pane.quarters.ph-halves**
+* 4x3 panes: **.pane.quarters.ph-thirds**
+* 5x2 panes: **.pane.fifths.ph-halves**
+* 5x3 panes: **.pane.fifths.ph-thirds**
+* 5x4 panes: **.pane.fifths.ph-quarters**
+* 6x2 panes: **.pane.sixths.ph-halves**
+* 6x3 panes: **.pane.sixths.ph-thirds**
+* 6x4 panes: **.pane.sixths.ph-quarters**
+* 6x5 panes: **.pane.sixths.ph-fifths**
 
 ### Blocks
 Blocks are flexbox units that are most ideal for standard web and application layouts. Blocks can be nested within panes, other blocks, or within a CSS grid layout. Simply wrap **.block** elements within a wrapper with either class: **.block-wrap** or **.row** (they are both flexbox wrappers). 
