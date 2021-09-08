@@ -1,6 +1,7 @@
 **Proposed enhancements and changes:**
  
 * Make Panes responsive across devices
+* Improve fluidity of PolyGrids to better scale in size
 
 
 **Completed for 1.1:**
