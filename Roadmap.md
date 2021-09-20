@@ -2,11 +2,4 @@
  
 * Make Panes responsive across devices
 * Improve fluidity of PolyGrids to better scale in size
-
-
-**Completed for 1.1:**
-* Add additional height-restrictive classes for Panes (ex. half, third, etc.), so that Panes can be 2x3, 3x2, 4x2, 2x4, etc.
-* Make all alignment classes responsive across all device types 
-* Removed max limit width for x-large sizes, so that it is now 1201px and up
-* Updated to better support latest Bootstrap grid (5.x)
-* Base and element height and growth rate classes now responsive across devices
+* Fix bug where quick widths are not supported within a Bootstrap grid layout
