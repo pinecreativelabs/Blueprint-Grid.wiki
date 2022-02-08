@@ -99,7 +99,7 @@ Unit wrappers and individual items can have widths and heights defined.
 Width and height values range from 5 to 100, incremented in values of 5 (ex. 5, 10, 15, ... ,90, 59, 100). Also supported are one-third and two-third widths (33, 34 and 66, 67 respectively). 
 
 ### Base Widths
-Base widths can be applied to any element item, and are based on a percentage width of it's container. Apply the class **.bw_X_, where _X_ is a numeric value as stated above. 
+Base widths can be applied to any element item, and are based on a percentage width of it's container. Apply the class **.bwX, where X is a numeric value as stated above. 
 
 EX1: **.block.bw75, .block.bw25** - two blocks, with the first occupying 75% width, the second occupying 25% width. 
 
@@ -108,7 +108,7 @@ EX2: **.brick.bw-one-third, .brick.bw-two-thirds** - two bricks, with the first 
 EX3: **.bw20, .bw60, .bw20** - three items, with the first and third taking up 20% width each, and the middle block taking up 40% width. 
 
 ### Base Heights
-Base heights are proportionate to the viewport height. Apply the class **.bh_X_, where _X_ is a numeric value as stated above. 
+Base heights are proportionate to the viewport height. Apply the class **.bhX, where X is a numeric value as stated above. 
 
 EX1: **.block.bh50** - the block will occupy 50% of the height of the viewport
 
@@ -117,7 +117,7 @@ EX2: **.brick.bh33** - the brick will occupy one-third of the height of the view
 EX3: **.bh25** - the item will take up 25% of the height of the viewport
 
 ### Relative Heights
-To make the height of an item relative to that of it's container, simply remove the _b_ from a Base Height class: **.h_X_**. 
+To make the height of an item relative to that of it's container, simply remove the b from a Base Height class: **.hX**. 
 
 EX: **.h100** - the item will be equal to 100% of the height of it's container. 
 
