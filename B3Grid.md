@@ -18,7 +18,7 @@ Panes are units that fill up the entire viewport, which can be evenly divided up
 
 Panes cannot be nested within containers, as they will occupy the full width of the viewport, regardless. They are very useful for app layouts and dashboard pages that need to be contained explicitly within a viewport. 
 
-Simply apply the class **.pane** to an element, and wrap elements within it. Let's say we want to create a 3x3 pane layout, so that there are 9 panes always contained within the viewport, we would wrap 9 elements within: 
+Simply apply the class **.pane** to an element, and wrap **.block** elements within it. Let's say we want to create a 3x3 pane layout, so that there are 9 panes always contained within the viewport, we would wrap 9 **.block** elements within: 
 
 **.pane.thirds**
 
