@@ -96,7 +96,7 @@ Apply these classes to individual items:
 ## Base Widths & Heights
 Unit wrappers and individual items can have widths and heights defined.
 
-Width and height values range from 5 to 100, incremented in values of 5 (ex. 5, 10, 15, ... ,90, 59, 100). Also supported are one-third and two-third widths (33, 34 and 66, 67 respectively). 
+Width and height values range from 5 to 100, incremented in values of 5 (ex. 5, 10, 15, ... ,90, 95, 100). Also supported are one-third and two-third widths (33, 34 and 66, 67 respectively). 
 
 ### Base Widths
 Base widths can be applied to any element item, and are based on a percentage width of it's container. Apply the class **.bwX**, where X is a numeric value as stated above. 
