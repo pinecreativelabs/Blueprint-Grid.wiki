@@ -175,7 +175,7 @@ For base (viewport) heights:
 * **.bhX-xxl**
 * **.bhX-xl**
 * **.bhX-lg**
-* **.bhX_-md**
+* **.bhX-md**
 * **.bhX-sm**
 * **.bhX-xs** 
 
