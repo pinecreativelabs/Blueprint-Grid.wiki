@@ -99,7 +99,7 @@ Unit wrappers and individual items can have widths and heights defined.
 Width and height values range from 5 to 100, incremented in values of 5 (ex. 5, 10, 15, ... ,90, 59, 100). Also supported are one-third and two-third widths (33, 34 and 66, 67 respectively). 
 
 ### Base Widths
-Base widths can be applied to any element item, and are based on a percentage width of it's container. Apply the class **.bwX, where X is a numeric value as stated above. 
+Base widths can be applied to any element item, and are based on a percentage width of it's container. Apply the class **.bwX**, where X is a numeric value as stated above. 
 
 EX1: **.block.bw75, .block.bw25** - two blocks, with the first occupying 75% width, the second occupying 25% width. 
 
@@ -108,7 +108,7 @@ EX2: **.brick.bw-one-third, .brick.bw-two-thirds** - two bricks, with the first 
 EX3: **.bw20, .bw60, .bw20** - three items, with the first and third taking up 20% width each, and the middle block taking up 40% width. 
 
 ### Base Heights
-Base heights are proportionate to the viewport height. Apply the class **.bhX, where X is a numeric value as stated above. 
+Base heights are proportionate to the viewport height. Apply the class **.bhX**, where X is a numeric value as stated above. 
 
 EX1: **.block.bh50** - the block will occupy 50% of the height of the viewport
 
