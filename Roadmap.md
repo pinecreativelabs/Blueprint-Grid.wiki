@@ -4,4 +4,5 @@
 * Make Panes responsive across devices
 * Improve fluidity of PolyGrids to better scale in size
 * Fix bug where quick widths are not supported within a Bootstrap grid layout
+* Segregate grid methods into separate minified files
 * New Chaos Grid! 
