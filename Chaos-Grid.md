@@ -54,4 +54,11 @@ Additionally, we can create absolute chaos on every other 2nd, 3rd, 4th, or 5th 
 All other elements are relative-positioned with a z-index of 1. Example: **.chaos-grid.absolute-fourths** will make every 4th element absolute-positioned with a z-index of 4. 
 
 ## Orderly on Mobile
-Chaos will reign on mobile by default. However, we may want to retain order on mobile devices for the sake and sanity of mobile users. 
+Chaos will reign on mobile by default. However, we may want to retain order on mobile devices for the sake and sanity of mobile users. Apply the class: **.orderly-on-mobile** to the chaos-grid wrapper. This will do the following on devices 667px and down:
+* Makes all elements relative-positioned
+* Displays all elements as blocks, 100% width max. 
+* Resets all offsets to 0
+
+Ex: **.chaos-grid.orderly-on-mobile**
+
+## Offsets
