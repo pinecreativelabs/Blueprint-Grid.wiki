@@ -4,7 +4,7 @@ Chaos Grid is the anti-grid grid. It does the following:
 * Offsets elements from the top, bottom, left, or right from the chaos-grid wrapper
 
 ## Overview
-Chaos Grid turns the following elements into inline-blocks: 
+Chaos Grid turns the following child elements into inline-blocks: 
 * a
 * article
 * blockquote
@@ -28,7 +28,7 @@ By default, the following happens to all chaos-grid elements:
 * Relative-positioned 
 * Have minimum width of 10% of viewport, except img and video tags
 
-The above is only applied directly to child elements of the chaos-grid container. 
+This is only applied directly to child elements of the chaos-grid container. 
 
 ## Positioning Elements
 Just like alternate realities, we can create chaos by making every other element either relative- or absolute-positioned.
