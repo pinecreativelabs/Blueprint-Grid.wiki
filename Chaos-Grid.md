@@ -55,14 +55,6 @@ Additionally, we can create absolute chaos on every other 2nd, 3rd, 4th, or 5th 
 
 All other elements are relative-positioned with a z-index of 1. Example: **.chaos-grid.absolute-fourths** will make every 4th element absolute-positioned with a z-index of 4. 
 
-## Orderly on Mobile
-Chaos will reign on mobile by default. However, we may want to retain order on mobile devices for the sake and sanity of mobile users. Apply the class: **.orderly-on-mobile** to the chaos-grid wrapper. This will do the following on devices 667px and down:
-* Makes all elements relative-positioned
-* Displays all elements as blocks, 100% width max. 
-* Resets all offsets to 0
-
-Ex: **.chaos-grid.orderly-on-mobile**
-
 ## Offsets
 We can offset elements from their original position within the chaos-grid wrapper. Elements can be either pushed or pulled from the top, bottom, left, or right. 
 
@@ -100,3 +92,20 @@ We can also apply these classes to the chaos-grid wrapper to move every other 2n
 * **.pull-up-fifths** - every 5th element is moved up from the top
 
 The same applies to the other directions as well. Example: **.pull-left-fourths** moves every 4th element from the left in the negative direction.
+
+### Multiplied Moves
+We can multiply how far any individual element is moved by up to 5 times. Just add an **-Nx** onto a push or pull class, where _N_ is either 2, 3, 4, or 5. The number multiplies the value of push or pull unit variable.
+* **.push-up-2x**
+* **.pull-down-3x**
+* **.push-left-4x**
+* **.pull-right-5x**
+
+If we set our default push values to 20px and pull values to -20px, and if we applied all four of the above classes to the same element, it would be moved 40px from the top, -60px from the bottom, 80px from the left, and -100px from the right. 
+
+## Orderly on Mobile
+Chaos will reign on mobile by default. However, we may want to retain order on mobile devices for the sake and sanity of mobile users. Apply the class: **.orderly-on-mobile** to the chaos-grid wrapper. This will do the following on devices 667px and down:
+* Makes all elements relative-positioned
+* Displays all elements as blocks, 100% width max. 
+* Resets all offsets to 0
+
+Ex: **.chaos-grid.orderly-on-mobile**
