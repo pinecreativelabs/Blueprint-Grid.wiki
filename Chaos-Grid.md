@@ -33,22 +33,25 @@ Just like alternate realities, we can create chaos by making every other element
 
 ### Relative Chaos
 To make every other element relative-positioned. Simply apply the class **.relative** to the chaos-grid wrapper, and the following happens: 
-* Odd-numbered elements are relative-positioned 
-* Even-numbered elements are absolute-positioned 
+* Odd-numbered elements are relative-positioned with z-index of 1
+* Even-numbered elements are absolute-positioned with z-index of 2
 
 ex: **.chaos-grid.relative**
 
 ### Absolute Chaos
 Alternatively, can create absolute chaos by making every other element absolute-positioned. Apply the class **.absolute** to the chaos-grid wrapper. 
-* Odd-numbered elements are absolute-positioned
-* Even-numbered elements are relative-positioned 
+* Odd-numbered elements are absolute-positioned with z-index of 1
+* Even-numbered elements are relative-positioned with z-index of 2
 
 ex: **.chaos-grid.absolute** 
 
 Additionally, we can create absolute chaos on every other 2nd, 3rd, 4th, or 5th element. To be this evil, we can apply any of the following classes to the chaos-grid wrapper: 
-* **.absolute-seconds** - every 2nd element is absolute-positioned
-* **.absolute-thirds** - every 3rd element is absolute-positioned 
-* **.absolute-fourths** - every 4th element is absolute-positioned
-* **.absolute-fifths** - every 5th element is absolute-positioned 
+* **.absolute-seconds** - every 2nd element is absolute-positioned, z-index = 2
+* **.absolute-thirds** - every 3rd element is absolute-positioned, z-index = 3
+* **.absolute-fourths** - every 4th element is absolute-positioned, z-index = 4
+* **.absolute-fifths** - every 5th element is absolute-positioned, z-index = 5
+
+All other elements are relative-positioned with a z-index of 1. Example: **.chaos-grid.absolute-fourths** will make every 4th element absolute-positioned with a z-index of 4. 
 
 ## Orderly on Mobile
+Chaos will reign on mobile by default. However, we may want to retain order on mobile devices for the sake and sanity of mobile users. 
