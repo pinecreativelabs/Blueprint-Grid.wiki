@@ -5,7 +5,7 @@ Chaos Grid is the anti-grid grid. It does the following:
 
 ## Overview
 Chaos Grid turns the following elements into inline-blocks: 
-* a (links)
+* a
 * article
 * blockquote
 * code
@@ -14,7 +14,41 @@ Chaos Grid turns the following elements into inline-blocks:
 * figure
 * form
 * iframe
+* img
 * nav
 * p
 * pre
 * section
+* video
+
+Place any of the above elements within a container with the class **.chaos-grid**. 
+
+By default, the following happens to all chaos-grid elements: 
+* Displayed as inline-blocks
+* Relative-positioned 
+* Have minimum width of 10% of viewport, except img and video tags
+
+## Positioning Elements
+Just like alternate realities, we can create chaos by making every other element either relative- or absolute-positioned.
+
+### Relative Chaos
+To make every other element relative-positioned. Simply apply the class **.relative** to the chaos-grid wrapper, and the following happens: 
+* Odd-numbered elements are relative-positioned 
+* Even-numbered elements are absolute-positioned 
+
+ex: **.chaos-grid.relative**
+
+### Absolute Chaos
+Alternatively, can create absolute chaos by making every other element absolute-positioned. Apply the class **.absolute** to the chaos-grid wrapper. 
+* Odd-numbered elements are absolute-positioned
+* Even-numbered elements are relative-positioned 
+
+ex: **.chaos-grid.absolute** 
+
+Additionally, we can create absolute chaos on every other 2nd, 3rd, 4th, or 5th element. To be this evil, we can apply any of the following classes to the chaos-grid wrapper: 
+* **.absolute-seconds** - every 2nd element is absolute-positioned
+* **.absolute-thirds** - every 3rd element is absolute-positioned 
+* **.absolute-fourths** - every 4th element is absolute-positioned
+* **.absolute-fifths** - every 5th element is absolute-positioned 
+
+## Orderly on Mobile
