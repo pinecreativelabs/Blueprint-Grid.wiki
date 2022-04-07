@@ -27,6 +27,7 @@ By default, the following happens to all chaos-grid elements:
 * Displayed as inline-blocks
 * Relative-positioned 
 * Have minimum width of 10% of viewport, except img and video tags
+The above is only applied directly to child elements of the chaos-grid container. 
 
 ## Positioning Elements
 Just like alternate realities, we can create chaos by making every other element either relative- or absolute-positioned.
@@ -62,3 +63,4 @@ Chaos will reign on mobile by default. However, we may want to retain order on m
 Ex: **.chaos-grid.orderly-on-mobile**
 
 ## Offsets
+We can offset elements from their original position within the chaos-grid wrapper. 
