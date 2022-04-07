@@ -64,4 +64,9 @@ Chaos will reign on mobile by default. However, we may want to retain order on m
 Ex: **.chaos-grid.orderly-on-mobile**
 
 ## Offsets
-We can offset elements from their original position within the chaos-grid wrapper. 
+We can offset elements from their original position within the chaos-grid wrapper. Elements can be either pushed or pulled from the top, bottom, left, or right. 
+
+### Push vs Pull
+Pushing an element means that it is moved in the positive direction, whereas pulling it is moved in the negative direction. By default, all pushed elements are moved by 1em, and pulled elements are moved by -1em. 
+
+The default push / pull values can be changed in the _chaos-grid.css_ file. 
