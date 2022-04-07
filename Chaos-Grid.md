@@ -69,4 +69,34 @@ We can offset elements from their original position within the chaos-grid wrappe
 ### Push vs Pull
 Pushing an element means that it is moved in the positive direction, whereas pulling it is moved in the negative direction. By default, all pushed elements are moved by 1em, and pulled elements are moved by -1em. 
 
-The default push / pull values can be changed in the _chaos-grid.css_ file. 
+The default push / pull values can be changed in the _chaos-grid.css_ or _chaos-grid.min.css_ file. Any type of unit value can be used (ex. 40px, -10vw, 5vh, -25%, etc.).
+
+### Push Elements
+Individual elements can be pushed in any positive direction. Apply any of these classes to any given element: 
+* **.push-up** - move down from top
+* **.push-down** - move up from bottom
+* **.push-left** - positive move from left
+* **.push-right** - positive move from right
+
+We can also apply these classes to the chaos-grid wrapper to move every other 2nd, 3rd, 4th, and 5th elements:
+* **.push-up-seconds** - every 2nd element is moved down from the top
+* **.push-up-thirds** - every 3rd element is moved down from the top
+* **.push-up-fourths** - every 4th element is moved down from the top
+* **.push-up-fifths** - every 5th element is moved down from the top
+
+The same applies to the other directions as well. Example: **.push-left-fourths** moves every 4th element from the left in the positive direction.
+
+### Pull Elements
+Similar to pushing elements, we can move them in the negative direction. Apply any of these classes to any given element:
+* **.pull-up** - move up from top
+* **.pull-down** - move down from bottom
+* **.pull-left** - negative move from left
+* **.pull-right** - negative move from right
+
+We can also apply these classes to the chaos-grid wrapper to move every other 2nd, 3rd, 4th, and 5th elements:
+* **.pull-up-seconds** - every 2nd element is moved up from the top
+* **.pull-up-thirds** - every 3rd element is moved up from the top
+* **.pull-up-fourths** - every 4th element is moved up from the top
+* **.pull-up-fifths** - every 5th element is moved up from the top
+
+The same applies to the other directions as well. Example: **.pull-left-fourths** moves every 4th element from the left in the negative direction.
