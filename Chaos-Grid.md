@@ -27,6 +27,7 @@ By default, the following happens to all chaos-grid elements:
 * Displayed as inline-blocks
 * Relative-positioned 
 * Have minimum width of 10% of viewport, except img and video tags
+
 The above is only applied directly to child elements of the chaos-grid container. 
 
 ## Positioning Elements
