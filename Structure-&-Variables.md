@@ -6,6 +6,7 @@ CSS variables can be configured in the **source/methods/variables.css** file. Th
 * css-grid.css
 * chaos-grid.css
 * print-grid.css
+* polygrids.css
 
 The following variables are used throughout the above methods.
 
