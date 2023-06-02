@@ -1,7 +1,7 @@
 ### What is Blueprint Grid?
 Blueprint Grid is a multimethod CSS library for creating responsive layouts for mobile apps and websites. It is free and open source under the MIT license. Blueprint Grid is a project related to [Brutalist Framework](https://www.brutalistframework.com). 
 
-There are four methods for creating layouts: 
+There are five methods for creating layouts: 
 1. **B3Grid**: Blocks and Bricks Base Grid (Flexbox-based)
 2. **CSS grid**: auto-adjusting layouts based on CSS grid
 3. **Print Grid**: paper-friendly print grid
