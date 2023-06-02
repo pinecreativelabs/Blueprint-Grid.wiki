@@ -1,9 +1,14 @@
 CSS Grid is an alternate method for creating layouts. Rows and columns are automatically formed, and auto-adjust to best fit content within them. Unlike the flexbox-based B3Grid method, there is less control over controlling the size (width and height) of each element. However, markup is much simpler and requires applying far fewer classes to elements. 
 
 ### Grid Markup
-Wrap elements within a container with the class **.grid**. By default, only one column will be created. To create multiple columns, also apply class **.col-_X_**, where _X_ can be between 1 and 6 (one to six columns). 
+Wrap elements within a container with the class **.grid**. By default, only one column will be created. To create multiple columns, also apply any of the below classes to the _grid_ wrapper: 
+* **.col-2** - two columns
+* **.col-3** - three columns
+* **.col-4** - four columns
+* **.col-5** - five columns
+* **.col-6** - six columns
 
-EX: **.grid.col-3** - creates a 3-column grid. 
+Alternatively, you can use variables to define the number of columns and row height. Simply apply the class **.grid-vars** to apply the variables _--gridcols_ and _--gridrows_ to the _grid_ wrapper.
 
 ### G A P S
 By default, there are no gaps between grid rows and columns. To add gap spacing, simply apply any of the below classes to the grid wrapper:
