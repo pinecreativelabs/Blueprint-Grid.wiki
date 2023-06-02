@@ -1,1 +1,1 @@
-![Blueprint Grid](https://blueprintgrid.com/core/files/images/bpg_social.jpg)
+![Blueprint Grid](https://www.blueprintgrid.com/core/files/images/bpg-social.jpg)
