@@ -6,8 +6,8 @@ Wrap elements within a container with the class **.grid**. By default, only one 
 EX: **.grid.col-3** - creates a 3-column grid. 
 
 ### G A P S
-By default, there are no gaps between columns. To add gap spacing, simply apply any of the below classes to the grid wrapper:
-* **.gap** - uses variable --gridgap to apply spacing between both rows and columns.
+By default, there are no gaps between grid rows and columns. To add gap spacing, simply apply any of the below classes to the grid wrapper:
+* **.gap** - uses variable _--gridgap_ to apply spacing between both rows and columns.
 * **.colgap** - uses variable _--gridcolgap_ to apply spacing between columns only.
 * **.rowgap** - uses variable _--gridrowgap_ to apply spacing between rows only.
 
