@@ -1,4 +1,3 @@
-## Variables
 CSS variables can be configured in the **source/methods/variables.css** file. This file is imported into the following CSS method files: 
 * b3grid.css
 * css-grid.css
