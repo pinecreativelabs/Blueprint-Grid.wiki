@@ -17,12 +17,16 @@ Where X is a value between 1 and 12. Alternatively, column widths can be specifi
 **COLUMN GAPS:**
 
 By default, _.pgrid_ creates 1em of gap spacing between columns. Use these classes to modify the amount of gap spacing:
+* **.col-gap** - uses _--colgap_ variable to apply gap spacing
 * **.no-gap** - removes gap spacing
 * **.cg-2x** - doubles gap spacing (2em)
 * **.cg-3x** - triples gap spacing (3em)
 * **.cg-4x** - quadruples gap spacing (4em)
 * **.cg-5x** - 5x the gap spacing (5em)
 * **.cg-6x** - 6x the gap spacing (6em)
+
+**SPANNING COLUMNS**
+A child element of a multi-column print layout can be made to span across all columns. Simply apply the following class to a child element: **.c-span**
 
 ## Paper Pages
 Some content may be designed for specific paper page sizes, intended for printing. We've included some common paper page sizes, which _.pgrid_ content can be wrapped within. Wrap printable content within a paper page, like so: **.paper .page**.
