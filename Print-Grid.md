@@ -26,6 +26,7 @@ By default, _.pgrid_ creates 1em of gap spacing between columns. Use these class
 * **.cg-6x** - 6x the gap spacing (6em)
 
 **SPANNING COLUMNS**
+
 A child element of a multi-column print layout can be made to span across all columns. Simply apply the following class to a child element: **.c-span**
 
 ## Paper Pages
