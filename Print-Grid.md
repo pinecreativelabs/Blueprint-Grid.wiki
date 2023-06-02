@@ -1,14 +1,15 @@
 Intended primarily for printer-friendly content, Print Grid can be used to divide content up into columns. Create elements with up to 12 columns. Columns can have specified widths in either cm- or em-based units. 
 
-## .pgrid
-Apply the class **.pgrid** to any element that will be divided into columns. This is most ideal for paragraphs, although any element can be have this applied. 
+## .printgrid
+Apply the class **.printgrid** to any element that will be divided into columns, with gap spacing. This class uses the CSS variables _--colcount_ and _--colgap_ to apply a custom column count, and gap spacing for rows and columns. Column widths auto-fill the available space. 
 
-### COLUMN COUNT
+## COLUMNS
+**COLUMN COUNT:**
 To specify how many columns should be created, apply class  **.cc-_X_**, where _X_ can be 1 - 12 (up to 12 columns).
 
-EX: **p.pgrid.cc3** = paragraph divided into 3 columns.
+EX: **p.cc3** = paragraph divided into 3 columns.
 
-### COLUMN WIDTHS
+**COLUMN WIDTHS**
 Column widths can be specified using either **em** or **cm** units. For centimeter-based widths, the values range in value from 1 to 12: 
 
 **.cw-cm-X**
@@ -17,7 +18,7 @@ Where X is a value between 1 and 12. Alternatively, column widths can be specifi
 
 **.cw-em-5/10/15/20/25/30**
 
-### COLUMN GAPS
+**COLUMN GAPS**
 By default, _.pgrid_ creates 1em of gap spacing between columns. Use these classes to modify the amount of gap spacing:
 * **.no-gap** - removes gap spacing
 * **.cg-2x** - doubles gap spacing (2em)
@@ -29,7 +30,7 @@ By default, _.pgrid_ creates 1em of gap spacing between columns. Use these class
 ## Paper Pages
 Some content may be designed for specific paper page sizes, intended for printing. We've included some common paper page sizes, which _.pgrid_ content can be wrapped within. Wrap printable content within a paper page, like so: **.paper .page**.
 
-### Page Sizes
+**Page Sizes**
 Paper page sizes can be specified by applying any of the below classes to a _.page_ (ex. **.paper .page.letter**). 
 * **.a0** - 841 x 1189mm
 * **.a1** - 594 x 841mm
