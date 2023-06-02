@@ -5,7 +5,8 @@ There are four methods for creating layouts:
 1. **B3Grid**: Blocks and Bricks Base Grid (Flexbox-based)
 2. **CSS grid**: auto-adjusting layouts based on CSS grid
 3. **Print Grid**: paper-friendly print grid
-4. **PolyGrids**: creative grids with multiple dimensions
+4. **cHaOs GrId**: the anti-grid grid!
+5. **PolyGrids**: creative grids with multiple dimensions
 
 ### Who created Blueprint Grid?
 Blueprint Grid was created and developed by [Brad Fogelstrom](http://www.bradfogelstrom.com) as part of the larger Brutalist Framework project. 
