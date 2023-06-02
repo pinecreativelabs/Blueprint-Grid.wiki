@@ -6,21 +6,15 @@ Apply the class **.printgrid** to any element that will be divided into columns,
 ## COLUMNS
 **COLUMN COUNT:**
 
-To specify how many columns should be created, apply class  **.cc-_X_**, where _X_ can be 1 - 12 (up to 12 columns).
+To specify how many columns should be created, apply class  **.cc-_X_**, where _X_ can be 1 - 12 (up to 12 columns). EX: **p.cc3** = paragraph divided into 3 columns.
 
-EX: **p.cc3** = paragraph divided into 3 columns.
+**COLUMN WIDTHS:**
 
-**COLUMN WIDTHS**
+Column widths can be specified using either **em** or **cm** units. For centimeter-based widths, the values range in value from 1 to 12: **.cw-cm-X**
 
-Column widths can be specified using either **em** or **cm** units. For centimeter-based widths, the values range in value from 1 to 12: 
+Where X is a value between 1 and 12. Alternatively, column widths can be specified by **em** values ranging in values incremented by 5, ranging from 5 to 30: **.cw-em-5/10/15/20/25/30**
 
-**.cw-cm-X**
-
-Where X is a value between 1 and 12. Alternatively, column widths can be specified by **em** values ranging in values incremented by 5, ranging from 5 to 30: 
-
-**.cw-em-5/10/15/20/25/30**
-
-**COLUMN GAPS**
+**COLUMN GAPS:**
 
 By default, _.pgrid_ creates 1em of gap spacing between columns. Use these classes to modify the amount of gap spacing:
 * **.no-gap** - removes gap spacing
