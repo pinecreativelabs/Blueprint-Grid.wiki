@@ -10,18 +10,29 @@ CSS variables can be configured in the **source/methods/variables.css** file. Th
 The following variables are used throughout the above methods.
 
 **B3Grid:**
-* _--tilepad_: applies padding to Tiles (ex. _1rem_)
+* _**--tilepad**_: applies padding to Tiles (ex. _1rem_)
 
-**CSS Grid**
-* _--gridgap_: gap spacing to be applied to both rows and columns
-* _--gridcolgap_: gap spacing for columns only
-* _--gridrowgap_: gap spacing for rows only
-* _--gridcols_: grid column width (ex. _25%_)
-* _--gridrows_: grid row height (ex. _150px_)
+**CSS Grid:**
+* _**--gridgap**_: gap spacing to be applied to both rows and columns
+* _**--gridcolgap**_: gap spacing for columns only
+* _**--gridrowgap**_: gap spacing for rows only
+* _**--gridcols**_: grid column width (ex. _25%_)
+* _**--gridrows**_: grid row height (ex. _150px_)
 
 **Print Grid**
-* _--colcount_: number of columns (ex. _3_)
-* _--colgap_: column gap spacing (ex. _20px_)
-* _--colwidth_: column width (ex. _3cm_)
+* _**--colcount**_: number of columns (ex. _3_)
+* _**--colgap**_: column gap spacing (ex. _20px_)
+* _**--colwidth**_: column width (ex. _3cm_)
 
-**cHaOs gRiD**
+**cHaOs gRiD:**
+* _**--pull-right**_: column width (ex. _3cm_)
+* _**--push-right**_: column width (ex. _3cm_)
+* _**--pull-left**_: column width (ex. _3cm_)
+* _**--push-left**_: column width (ex. _3cm_)
+* _**--pull-up**_: column width (ex. _3cm_)
+* _**--push-up**_: column width (ex. _3cm_)
+* _**--pull-down**_: column width (ex. _3cm_)
+* _**--push-down**_: column width (ex. _3cm_)
+
+**Isogrid:**
+* _**--isocols**_: Default number of columns in Isogrid (ex. _3_)
