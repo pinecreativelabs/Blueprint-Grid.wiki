@@ -109,3 +109,5 @@ Chaos will reign on mobile by default. However, we may want to retain order on m
 * Resets all offsets to 0
 
 Ex: **.chaos-grid.orderly-on-mobile**
+
+## Randomize
