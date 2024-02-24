@@ -1,0 +1,1 @@
+Bento grid is added in 2.0.
