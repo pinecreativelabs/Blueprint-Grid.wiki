@@ -15,7 +15,7 @@ Wrap child elements ("Bento boxes") within a **.bentogrid** container. Apply the
 <div class="bentogrid">
    <div data-bento="1x2">...1x2 box...</div>
    <div data-bento="3x2">...3x2 box...</div>
-   <div data-bento="2x1">...2-x box...</div>
+   <div data-bento="2x1">...2x1 box...</div>
    <div>...filler box 1...</div>
    <div>...filler box 2...</div>
 </div>
