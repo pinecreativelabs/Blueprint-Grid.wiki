@@ -10,6 +10,9 @@ The following variables are used throughout the above methods.
 **B3Grid:**
 * _**--tilepad**_: applies padding to Tiles (ex. _1rem_)
 
+**Bento Grid:**
+* _**--rounding**_: apply rounded corners to Bento boxes (ex. _20px_)
+
 **CSS Grid:**
 * _**--gridgap**_: gap spacing to be applied to both rows and columns
 * _**--gridcolgap**_: gap spacing for columns only
