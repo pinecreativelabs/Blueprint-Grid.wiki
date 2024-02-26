@@ -111,3 +111,10 @@ Chaos will reign on mobile by default. However, we may want to retain order on m
 Ex: **.chaos-grid.orderly-on-mobile**
 
 ## Randomize
+Chaos Grid child elements can be randomly positioned using vanilla javascript. Child elements will have margin spacing applied to them, with values ranging between -140px and 240px. This will cause elements to appear scattered, with some possibly overlapping others. 
+
+To add this effect, two things are needed: 
+1. Apply the class **.randomize** to the _.chaos-grid_ wrapper (ex: **.chaos-grid.randomize**)
+2. Load the following javascript file: **/source/methods/js/chaos-grid.js**
+
+For further random chaos, you can also randomly skew and rotate elements. Child elements will be randomly skewed between -45 and 45 degrees, as well as rotated between -35 and 70 degrees. To do this, also apply the class **.tilt**. The Chaos Grid wrapper should now be: **.chaos-grid.randomize.tilt**.
