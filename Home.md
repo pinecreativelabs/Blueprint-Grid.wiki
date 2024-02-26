@@ -5,8 +5,9 @@ There are five methods for creating layouts:
 1. **B3Grid**: Blocks and Bricks Base Grid (Flexbox-based)
 2. **CSS grid**: auto-adjusting layouts based on CSS grid
 3. **Print Grid**: paper-friendly print grid
-4. **cHaOs GrId**: the anti-grid grid!
-5. **PolyGrids**: creative grids with multiple dimensions
+4. **Bento Grid**: dynamic auto-fill grid
+5. **cHaOs GrId**: the anti-grid grid!
+6. **PolyGrids**: creative grids with multiple dimensions
 
 ### Who created Blueprint Grid?
 Blueprint Grid was created and developed by [Brad Fogelstrom](http://www.bradfogelstrom.com) as part of the larger Brutalist Framework project. 
@@ -22,9 +23,10 @@ Most CSS grid systems only offer one method for creating responsive layouts. Blu
 
 ### How can Blueprint Grid be used?
 It can be used to create layouts for just about anything, including: 
-* Responsive website layouts
+* Responsive and dynamic website layouts
 * Dashboard / application pages
 * Printer-friendly layouts 
+* Chaotic layouts (anti-design)
 
 ### Where did Blueprint Grid come from?
 The term blueprint is used to refer to a floor plan or overall layout, especially in architecture. Brutalist style architecture inspired the creation of [Brutalist Framework](http://www.brutalistframework.com), which is where Blueprint Grid came from. 
