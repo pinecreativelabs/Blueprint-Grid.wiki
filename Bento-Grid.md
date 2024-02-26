@@ -11,5 +11,4 @@ This script will automatically organize elements into a "best-fit" layout, depen
 ## Markup
 Wrap child elements ("Bento boxes") within a **.bentogrid** container. Apply the following data attribute to child elements to specify dimensions: **data-bento="2x2"**. Any child elements that do _NOT_ have this data attribute will be treated as "filler" elements, which will be used to fill up available space. 
 
-`<div class="bentogrid">
-</div>`
+`<div class="bentogrid"></div>`
