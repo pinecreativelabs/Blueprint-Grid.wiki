@@ -43,5 +43,5 @@ EX1: **.grid.col-5 div.c-span-2** - Within a 5-column grid, the div element will
 
 EX2: **.grid.col-5 div.r-span-3** - Within a 5-column grid, the div element will span across 3 rows.
 
-## Nesting
+### Nesting
 **IMPORTANT NOTE:** It is _NOT_ possible to nest a CSS grid within a Flexbox (B3Grid) layout. However, Flexbox layouts can be nested within a CSS Grid. 
