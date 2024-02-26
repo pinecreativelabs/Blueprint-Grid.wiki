@@ -118,3 +118,5 @@ To add this effect, two things are needed:
 2. Load the following javascript file: **/source/methods/js/chaos-grid.js**
 
 For further random chaos, you can also randomly skew and rotate elements. Child elements will be randomly skewed between -45 and 45 degrees, as well as rotated between -35 and 70 degrees. To do this, also apply the class **.tilt**. The Chaos Grid wrapper should now be: **.chaos-grid.randomize.tilt**.
+
+The standard classes mentioned previously (such as push and pull classes) can also be applied to respective elements, even with _randomize_ applied.
