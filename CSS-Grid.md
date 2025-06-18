@@ -18,7 +18,7 @@ Column content automatically adjusts to the width of the content, by default. Ho
 **Example:** If we want a three-column grid that adjusts to the **widest** content, we would apply: **.grid.col-max.col-3**
 
 ### Equal Height Content
-By default, CSS grid row items do not have the same height. We can make each column in a row have the same height simply by applying the class **.fh** (full-height), which makes the child elements within a grid wrapper take on 100% of the height of the row. 
+By default, the height of the row is dependent on the largest content within a row, making items within a row appear unequal. We can make each column in a row have the same height simply by applying the class **.fh** (full-height), which makes the child elements within a grid wrapper take on 100% of the height of the largest item within the row. 
 
 **Example:** For a four-column row with the same height for all columns: **.grid.col-4.fh**
 
