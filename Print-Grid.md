@@ -43,6 +43,9 @@ Paper page sizes can be specified by applying any of the below classes to a _.pa
 * **.a5** - 148 x 210mm
 * **.a6** - 105 x 148mm
 * **.a7** - 74 x 105mm
+* **.a8** - 52 x 74mm
+* **.a9** - 37 x 52mm
+* **.a10** - 26 x 37mm
 * **.b5** - 176 x 250mm
 * **.c5** - 162 x 229mm
 * **.letter** - 8.5 x 11in
@@ -52,6 +55,16 @@ Paper page sizes can be specified by applying any of the below classes to a _.pa
 * **.gov-legal** - 8.5 x 13in
 * **.tabloid** - 11 x 17in
 * **.ledger** - 17 x 11in
+* **.edp** - 11 x 14in
 * **.jr-legal** - 5 x 8in
+* **.ansi-c** - 17 x 22in
+* **.ansi-d** - 22 x 34in
+* **.ansi-e** - 34 x 44in
+* **.arch-a** - 9 x 12in
+* **.arch-b** - 12 x 18in
+* **.arch-c** - 18 x 24in
+* **.arch-d** - 24 x 36in
+* **.arch-e** - 36 x 48in
+* **.arch-e1** - 30 x 42in
 
 By default, paper pages have 1cm of padding. To remove page padding, simply apply class _.no-pad_ to a page container (ex. **.paper .page.no-pad**).
