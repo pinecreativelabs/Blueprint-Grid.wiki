@@ -66,5 +66,8 @@ Paper page sizes can be specified by applying any of the below classes to a _.pa
 * **.arch-d** - 24 x 36in
 * **.arch-e** - 36 x 48in
 * **.arch-e1** - 30 x 42in
+* **.biz-card** - 2 x 3.5in
 
-By default, paper pages have 1cm of padding. To remove page padding, simply apply class _.no-pad_ to a page container (ex. **.paper .page.no-pad**).
+By default, paper pages have no padding. To add 1cm of page padding, simply apply class _.pad_ to a page container (ex. **.paper .page.pad**).
+
+**LANDSCAPE ORIENTATION.** All paper pages are in portrait orientation by default. To change the orientation to landscape, simply apply the class **.landscape** to any page class (ex: **.letter.landscape**).
