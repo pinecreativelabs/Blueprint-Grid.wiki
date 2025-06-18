@@ -10,6 +10,13 @@ Wrap elements within a container with the class **.grid**. By default, only one 
 
 Alternatively, you can use variables to define the number of columns and row height. Simply apply the class **.grid-vars** to apply the variables _--gridcols_ and _--gridrows_ to the _grid_ wrapper.
 
+### Column Content Max/Min
+Column content automatically adjusts to the width of the content, by default. However, we may wish to set the column width to adjust to either the widest (maximum) or narrowest (minimum) content widths. Apply either of the following classes: 
+* **.col-max** - Sets the size of each column to depend on the largest item in the column
+* **.col-min** - Sets the size of each column to depend on the smallest item in the column
+
+**Example:** If we want a three-column grid that adjusts to the **widest** content, we would apply: **.grid.col-max.col-3**
+
 ### G A P S
 By default, there are no gaps between grid rows and columns. To add gap spacing, simply apply any of the below classes to the grid wrapper:
 * **.gap** - uses variable _--gridgap_ to apply spacing between both rows and columns.
