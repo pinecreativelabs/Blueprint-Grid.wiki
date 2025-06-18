@@ -17,6 +17,11 @@ Column content automatically adjusts to the width of the content, by default. Ho
 
 **Example:** If we want a three-column grid that adjusts to the **widest** content, we would apply: **.grid.col-max.col-3**
 
+### Equal Height Content
+By default, CSS grid row items do not have the same height. We can make each column in a row have the same height simply by applying the class **.fh** (full-height), which makes the child elements within a grid wrapper take on 100% of the height of the row. 
+
+**Example:** For a four-column row with the same height for all columns: **.grid.col-4.fh**
+
 ### G A P S
 By default, there are no gaps between grid rows and columns. To add gap spacing, simply apply any of the below classes to the grid wrapper:
 * **.gap** - uses variable _--gridgap_ to apply spacing between both rows and columns.
