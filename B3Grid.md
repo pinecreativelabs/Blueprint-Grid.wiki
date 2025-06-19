@@ -1,4 +1,41 @@
-B3Grid (Blocks and Bricks Base Grid) is a flexbox-based method to create layouts, and is comprised of "units", each of which has different behaviors. 
+B3Grid (Blocks and Bricks Base Grid) is a flexbox-based method to create layouts, and is comprised of "units", each of which has different behaviors. There is also an "Express" method, which is a lighter and simpler approach.
+
+## B3Grid Express
+This is a very simple method for creating Flexbox layouts. Child elements will be wrapped within the container class **.flex**. By default, flex items are in the row orientation. Modify the flex items with the following classes:
+* **.flex** - default rows
+* **.flex.column** - puts items into columns
+* **.flex.reverse** - reverse row
+* **.flex.columns.reverse ** - reverse columns
+* **.flex.middle** - vertically centers items
+* **.flex.start** - content positioned at start of container
+* **.flex.end** - content positioned at end of container
+* **.flex.around** - even spacing around items
+* **.flex.evenly** - even spacing distribution within container
+* **.flex.between** - even spacing between items
+* **.flex.stretch** - items stretch to fill container
+* **.flex.baseline** - items align on baseline
+
+**ITEM WIDTH.** Child elements can have any of the following classes applied to specify a width for each column:
+* **.sidebar** - 20% width
+* **.main** - 80% width
+* **.full** - 100% width
+* **.half** - 50% width
+* **.third** - 33% width
+* **.two-thirds** - 66% width
+* **.fourth** - 25% width
+* **.fifth** - 20% width
+
+These are responsive on screen sizes under 1200px. 
+
+**EXAMPLE MARKUP.** A basic three-column layout with equal height items would be:
+
+`
+<div class="flex stretch reverse">
+<div class="third">Item 1</div>
+<div class="third">Item 2</div>
+<div class="third">Item 3</div>
+</div>
+`
 
 ## B3Grid Units
 There are four types of B3Grid units: 
