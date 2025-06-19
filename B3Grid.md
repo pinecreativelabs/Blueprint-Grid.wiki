@@ -29,13 +29,11 @@ These are responsive on screen sizes under 1200px.
 
 **EXAMPLE MARKUP.** A basic three-column layout with equal height items would be:
 
-`
-<div class="flex stretch reverse">
-<div class="third">Item 1</div>
-<div class="third">Item 2</div>
-<div class="third">Item 3</div>
-</div>
-`
+`<div class="flex stretch reverse">`
+   `<div class="third">Item 1</div>`
+   `<div class="third">Item 2</div>`
+   `<div class="third">Item 3</div>`
+`</div>`
 
 ## B3Grid Units
 There are four types of B3Grid units: 
