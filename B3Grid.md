@@ -5,7 +5,7 @@ This is a very simple method for creating Flexbox layouts. Child elements will b
 * **.flex** - default rows
 * **.flex.column** - puts items into columns
 * **.flex.reverse** - reverse row
-* **.flex.columns.reverse ** - reverse columns
+* **.flex.columns.reverse** - reverse columns
 * **.flex.middle** - vertically centers items
 * **.flex.start** - content positioned at start of container
 * **.flex.end** - content positioned at end of container
